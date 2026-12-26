@@ -4,8 +4,8 @@
 <p align="center">
   <a href="https://rskey.dev/">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/cover-dark.webp">
-      <img src="assets/cover-light.webp" width="100%" alt="RS-Key. Open-source firmware for USB security keys. A Waveshare RP2350-One and a touchscreen key showing a GitHub sign-in.">
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RS-Key/.github/main/profile/assets/cover-dark.webp">
+      <img src="https://raw.githubusercontent.com/RS-Key/.github/main/profile/assets/cover-light.webp" width="100%" alt="RS-Key. Open-source firmware for USB security keys. A Waveshare RP2350-One and a touchscreen key showing a GitHub sign-in.">
     </picture>
   </a>
 </p>
@@ -31,12 +31,12 @@ Use the [Python](https://github.com/RS-Key/python-rs-key-sdk) or [TypeScript](ht
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/playground-dark.webp">
-    <img src="assets/playground-light.webp" width="410" alt="WebAuthn Playground showing Signature verified after Alice signs in with the virtual key.">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RS-Key/.github/main/profile/assets/playground-dark.webp">
+    <img src="https://raw.githubusercontent.com/RS-Key/.github/main/profile/assets/playground-light.webp" width="410" alt="WebAuthn Playground showing Signature verified after Alice signs in with the virtual key.">
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/emulator-dark.webp">
-    <img src="assets/emulator-light.webp" width="410" alt="RS-Key Emulator development build in Focus view. The virtual RP2350-One is waiting for a button press, with Press BOOT and Deny available.">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RS-Key/.github/main/profile/assets/emulator-dark.webp">
+    <img src="https://raw.githubusercontent.com/RS-Key/.github/main/profile/assets/emulator-light.webp" width="410" alt="RS-Key Emulator development build in Focus view. The virtual RP2350-One is waiting for a button press, with Press BOOT and Deny available.">
   </picture>
 </p>
 
