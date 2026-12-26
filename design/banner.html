@@ -1,0 +1,60 @@
+<!-- SPDX-License-Identifier: AGPL-3.0-only -->
+<!-- Copyright (C) 2026 RS-Key contributors -->
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Organization profile · RS-Key</title>
+  <link rel="stylesheet" href="../../rskey-landing/public/brand/tokens.css">
+  <style>
+    body { margin: 0; font-family: var(--sans) }
+    header {
+      width: 1080px;
+      height: 324px;
+      box-sizing: border-box;
+      position: relative;
+      isolation: isolate;
+      overflow: hidden;
+      display: grid;
+      align-content: center;
+      padding-left: 60px;
+      background: var(--paper);
+      color: var(--ink);
+    }
+    header::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: -1;
+      background: radial-gradient(var(--dots) 1.4px, transparent 1.5px) 0 2px / 20px 20px;
+      mask-image: linear-gradient(90deg, transparent 33%, black 70%);
+    }
+    [data-theme="dark"] header { background: radial-gradient(ellipse 42% 100% at 87% 68%, #293440, transparent), var(--paper) }
+    h1 { margin: 0 0 0 -12px; display: flex; align-items: center; gap: 8px; font: 650 76px/1 var(--sans); letter-spacing: -.05em }
+    h1 img { width: 108px }
+    p { margin: 10px 0 0; color: var(--text); font: 480 36px/1.16 var(--sans); letter-spacing: -.035em }
+    .board, .screen { position: absolute; filter: drop-shadow(0 15px 10px var(--shadow)) }
+    .board { width: 400px; left: 463px; top: -5px }
+    .screen { width: 270px; right: 16px; top: -4px }
+  </style>
+</head>
+<body>
+  <header>
+    <h1><img src="../../rskey-landing/public/assets/rs-key.svg" alt="">RS-Key</h1>
+    <p>Open-source firmware<br>for USB security keys</p>
+    <img class="board" src="../../rskey-landing/public/assets/board-front.webp" alt="">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="../../rskey-landing/public/assets/touch-lcd-approve.webp">
+      <img class="screen" src="../../rskey-landing/public/assets/touch-lcd-approve-light.webp" alt="">
+    </picture>
+  </header>
+  <script>
+    const theme = matchMedia('(prefers-color-scheme: dark)')
+    function applyTheme() {
+      document.documentElement.dataset.theme = theme.matches ? 'dark' : 'light'
+    }
+    theme.onchange = applyTheme
+    applyTheme()
+  </script>
+</body>
+</html>
