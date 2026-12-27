@@ -26,3 +26,20 @@ so the profile works on its own. Each picture has a light image and a dark varia
 
 Export each pair as WebP. Check the image descriptions, links and layout in
 both themes at phone and desktop widths before publishing.
+
+## Pre-commit checks
+
+Install [Betterleaks 2.0.3](https://github.com/betterleaks/betterleaks/releases/tag/v2.0.3)
+on your PATH and enable the [hook](.githooks/pre-commit) once per clone.
+
+```sh
+git config --local core.hooksPath .githooks
+git hook run pre-commit
+```
+
+The hook scans the staged snapshot for secrets, redacts findings and
+checks the diff for whitespace errors. Unstaged edits stay out of the checks.
+
+Python 3 checks the image sources in `profile/README.md` against the
+staged files in `profile/assets/`, including filename case. No network
+access is needed.
