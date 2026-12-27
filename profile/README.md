@@ -10,7 +10,7 @@
   </a>
 </p>
 
-**[RS-Key](https://github.com/TheMaxMur/RS-Key)** turns an RP2350 or RP2354 board into a USB security key.
+**[RS-Key](https://github.com/RS-Key/RS-Key)** turns an RP2350 or RP2354 board into a USB security key.
 The firmware is written in Rust and supports passkeys, SSH, Git signing, one-time codes, OpenPGP and PIV.
 
 Press **BOOT** on a [Waveshare RP2350-One](https://docs.rskey.dev/hardware.html) to approve a sign-in.
@@ -42,8 +42,8 @@ Use the [Python](https://github.com/RS-Key/python-rs-key-sdk) or [TypeScript](ht
 
 ## Source code
 
-- **Firmware** · [RS-Key](https://github.com/TheMaxMur/RS-Key) · [Releases](https://github.com/TheMaxMur/RS-Key/releases/latest)
+- **Firmware** · [RS-Key](https://github.com/RS-Key/RS-Key) · [Releases](https://github.com/RS-Key/RS-Key/releases/latest)
 - **Tools** · [CLI](https://github.com/RS-Key/rsk-cli) · [Terminal dashboard](https://github.com/RS-Key/rsk-tui) · [RP2350 emulation core](https://github.com/RS-Key/picoem)
 - **Web** · [Playground](https://github.com/RS-Key/demo) · [Flasher](https://github.com/RS-Key/flasher) · [Website and 3D models](https://github.com/RS-Key/landing)
 
-[Documentation](https://docs.rskey.dev/) · [Contributing](https://github.com/TheMaxMur/RS-Key/blob/main/CONTRIBUTING.md) · [Trust Center](https://rskey.dev/trust/) · [Report a vulnerability privately](https://github.com/TheMaxMur/RS-Key/security/advisories/new)
+[Documentation](https://docs.rskey.dev/) · [Contributing](https://github.com/RS-Key/RS-Key/blob/main/CONTRIBUTING.md) · [Trust Center](https://rskey.dev/trust/) · [Report a vulnerability privately](https://github.com/RS-Key/RS-Key/security/advisories/new)
