@@ -13,8 +13,6 @@
 **[RS-Key](https://github.com/RS-Key/RS-Key)** turns an RP2350 or RP2354 board into a USB security key.
 The firmware is written in Rust and supports passkeys, SSH, Git signing, one-time codes, OpenPGP and PIV.
 
-Press **BOOT** on a [Waveshare RP2350-One](https://docs.rskey.dev/hardware.html) to approve a sign-in.
-On the [touchscreen model](https://docs.rskey.dev/guides/display.html), you can review the site and account, enter your PIN and confirm on the key itself.
 
 **[Try the demo](https://demo.rskey.dev/)** · [Flash firmware](https://flash.rskey.dev/) · [Quick start](https://docs.rskey.dev/quickstart.html) · [Blog](https://blog.rskey.dev/)
 
