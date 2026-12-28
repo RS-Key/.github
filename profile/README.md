@@ -16,7 +16,7 @@ The firmware is written in Rust and supports passkeys, SSH, Git signing, one-tim
 Press **BOOT** on a [Waveshare RP2350-One](https://docs.rskey.dev/hardware.html) to approve a sign-in.
 On the [touchscreen model](https://docs.rskey.dev/guides/display.html), you can review the site and account, enter your PIN and confirm on the key itself.
 
-**[Try the demo](https://demo.rskey.dev/)** · [Flash firmware](https://flash.rskey.dev/) · [Quick start](https://docs.rskey.dev/quickstart.html)
+**[Try the demo](https://demo.rskey.dev/)** · [Flash firmware](https://flash.rskey.dev/) · [Quick start](https://docs.rskey.dev/quickstart.html) · [Blog](https://blog.rskey.dev/)
 
 > **Use a test account first.** RS-Key is experimental and has had no independent security audit.
 > Neither chip has a dedicated secure element. Read the [threat model](https://docs.rskey.dev/threat-model.html) and [limitations](https://docs.rskey.dev/limitations.html) before storing real credentials.
